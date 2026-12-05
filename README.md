@@ -56,6 +56,12 @@ Updates are signed, and Mori verifies the signature before installing one. The i
 
 Quit Mori and drag it to the Trash. To also erase its data, download `uninstall_macos.sh` from the latest release and run it with `--purge-data` (add `--purge-models` to remove the downloaded model too).
 
+## Windows preview
+
+A Windows build is not published here yet. The Windows release gate and
+clean-machine install smoke live in [`project_mori`](https://github.com/MindCore-LLC/project_mori):
+see `docs/windows-release-gate.md` and `scripts/verify_windows_clean_machine.py`.
+
 ## Status
 
 Early tester builds. Not notarized, so macOS asks you to confirm the first launch. Please report problems to the person who sent you Mori.
