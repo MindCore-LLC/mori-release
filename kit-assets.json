@@ -1,0 +1,8 @@
+{
+  "kit": "MindCore-LLC/affective-ui-kit",
+  "commit": "b7e53c63db741a8f0285397e290fa7dcbc0bd5d7",
+  "files": {
+    "assets/hero.png": "assets/mori/release/hero.png",
+    "assets/open-anyway.svg": "assets/mori/release/open-anyway.svg"
+  }
+}

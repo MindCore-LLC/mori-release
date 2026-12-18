@@ -65,3 +65,12 @@ see `docs/windows-release-gate.md` and `scripts/verify_windows_clean_machine.py`
 ## Status
 
 Early tester builds. Not notarized, so macOS asks you to confirm the first launch. Please report problems to the person who sent you Mori.
+
+## Kit art
+
+Art copied from [affective-ui-kit](https://github.com/MindCore-LLC/affective-ui-kit) is listed in [`kit-assets.json`](kit-assets.json), with the kit commit it came from. Do not edit those files here: change them in the kit, then pull them with a sibling kit checkout:
+
+```sh
+node ../affective-ui-kit/scripts/sync-kit.mjs .            # copy from ../affective-ui-kit and update the pin
+node ../affective-ui-kit/scripts/sync-kit.mjs . --check    # fail if a copy differs from the kit
+```
