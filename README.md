@@ -53,6 +53,9 @@ This is an early build for developers. Expect bugs.
 | Act on your Mac | Clicks and types in your apps. Risky steps ask again | You allow it with Touch ID |
 | Hear | Listens to your Mac's audio | You start it in See & hear |
 | Reminders, drawings, web search | Ask in chat. Web search needs Chrome, Edge or Brave | Ask; web search asks before it runs |
+| Goals and journal | Set goals and routines, and read the journal Mori writes. Set quiet hours | **Settings > Routines** |
+| Activity | See what Mori did | **Settings > Activity** |
+| Your data | Export a copy or delete everything | **Settings** |
 | Cloud model (optional) | "Think harder" sends that message to DeepSeek with your own key | Off unless you add a key |
 
 **Not in this alpha:** watching Reels, sending social messages, a mobile app.
