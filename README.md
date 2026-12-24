@@ -10,13 +10,13 @@ This repository holds **release files only** (installers and update feed). There
 
 ## Download
 
-**[Get the latest Mori (.dmg)](../../releases/latest)** and open the file named `Mori-<version>-arm64.dmg`.
+**[Get Mori 1.0.0 alpha (.dmg)](../../releases/tag/v1.0.0-alpha)** and open the file named `Mori-1.0.0-alpha-arm64.dmg`.
 
-> The first release has not been published yet. Until it is, the link above shows nothing.
+> This is an early test build for developers. Expect bugs.
 
 | You need | |
 |---|---|
-| macOS | 26 (Tahoe) or later |
+| macOS | 27.2 or later |
 | Mac | Apple silicon (M-series). Intel is not supported |
 | Disk | a few GB for the app and its model |
 
