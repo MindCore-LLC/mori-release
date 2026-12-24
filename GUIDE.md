@@ -14,7 +14,7 @@
 ## First run
 
 1. Confirm you are 18 or older and press **Start**.
-2. On **What Mori may do**, allow what you want, or press **Continue** to skip. You can change it later in **Settings > Review all permissions**.
+2. On **What Mori may do**, allow what you want, or press **Continue** to skip. You can change it later in **Settings > Review all permissions**. **Allow all** turns on the other switches, including memory, start at login and the optional cloud model. It does not give See or Act.
 3. If Mori asks to download her brain, eyes or voice, press the button and wait. The files come from Hugging Face, no account needed.
 4. Allow the microphone when macOS asks.
 
@@ -29,7 +29,8 @@
 
 - Memory is off until you turn it on in the tour, with **Allow all**, or in **Settings > Memory consent**.
 - When it is on, Mori saves facts you tell her without asking, including private ones such as health. She does not save passwords, keys, card or ID numbers.
-- Delete entries in **Memory**. **Settings > Delete all data** erases everything she keeps.
+- Delete entries in **Memory**. **Settings > Export data** saves a copy. **Settings > Delete all data** erases memory and your choices.
+- **Help train Affective's own models** in Settings is separate and off unless you turn it on.
 - Your data is in `~/Library/Application Support/com.moricrew.mori`.
 
 ## macOS permissions
