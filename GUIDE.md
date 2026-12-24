@@ -2,6 +2,8 @@
 
 [Back to the download page](README.md)
 
+This guide is written for macOS. Windows has [its own part](#mori-on-windows).
+
 ## Install
 
 1. Download `Mori-1.0.0-alpha-arm64.dmg` and `SHA256SUMS` from the [release](../../releases/tag/v1.0.0-alpha).
@@ -56,3 +58,46 @@ If a permission does not take effect, quit Mori and open it again. If a "Keychai
 
 1. In Mori, open **Settings > Prepare to uninstall** and follow the steps.
 2. Drag `Mori.app` to the Trash.
+
+## Mori on Windows
+
+### Install
+
+1. Download `Mori-1.0.0-alpha-windows-x64.zip` and `SHA256SUMS-windows` from the [release](../../releases/tag/v1.0.0-alpha).
+2. Optional check, in PowerShell: `Get-FileHash Mori-1.0.0-alpha-windows-x64.zip`. The result must match the line in `SHA256SUMS-windows`.
+3. Right-click the zip, choose **Extract All**, and open **Install Mori** in the new folder.
+4. If Windows says it protected your PC, click **More info**, then **Run anyway**. It can ask again when you first open Mori.
+5. Open **Mori** from the Start menu. You can delete the zip and the folder.
+
+To update, do the same with the newer zip. Your models, memories and settings stay.
+
+### First run
+
+1. Confirm you are 18 or older and press **Start**. Mori downloads her model, then a 148 MB file that lets her understand speech.
+2. Allow the microphone. If it stays off, turn on **Microphone access** and **Let desktop apps access your microphone** in **Settings > Privacy & security > Microphone**.
+3. Hold the mic button (or Space) to talk, or type.
+
+### What Windows does not have yet
+
+| Feature | On Windows |
+|---|---|
+| Hands-free talking | Hold the mic button instead |
+| Mori's own voice | She uses a Windows voice |
+| Languages you can speak | English only. You can type in other languages |
+| Seeing your screen | Choose one window in **See & hear**. She does not follow the window you are on |
+| Acting in your apps, web search | Not available |
+| Updates | Install the newer zip yourself |
+
+### Your data
+
+- Everything is in `%LOCALAPPDATA%\Mori`. Your chats leave the PC only if you add a DeepSeek key and ask Mori to think harder, or if you send feedback.
+- The DeepSeek key is kept in Windows Credential Manager.
+- Locking the PC or switching to another account stops Mori's listening and window reading.
+
+### Remove Mori
+
+1. In Mori, open **Settings > Prepare to uninstall** if you also want to erase your data. This step cannot be undone.
+2. Quit Mori from her icon in the notification area.
+3. Open **Settings > Apps > Installed apps**, find **Mori** and choose **Uninstall**.
+
+Without step 1, your memories and settings stay in `%LOCALAPPDATA%\Mori`. The downloaded models stay there either way: delete that folder to free the space.
