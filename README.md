@@ -12,7 +12,7 @@
 
 # Mori
 
-Mori is a desktop companion that lives on your Mac. You talk to her or type, her model runs on your computer, and you choose what she may see, hear and do.
+Mori is a desktop companion that lives on your Mac or Windows PC. You talk to her or type, her model runs on your computer, and you choose what she may see, hear and do.
 
 ## Download
 
@@ -33,6 +33,25 @@ Mori is a desktop companion that lives on your Mac. You talk to her or type, her
 
 This is an early build for developers. Expect bugs.
 
+### [Get Mori 1.0.0 alpha for Windows (.zip)](../../releases/tag/v1.0.0-alpha)
+
+> [!IMPORTANT]
+> **Windows will warn you the first time.** Mori is not code-signed yet. On "Windows protected your PC", click **More info**, then **Run anyway**.
+> If **Smart App Control** is on, Windows blocks Mori and gives no such button. Mori cannot run on that PC until it is signed.
+
+1. Download `Mori-1.0.0-alpha-windows-x64.zip`, right-click it and choose **Extract All**.
+2. Open **Install Mori** in the extracted folder. It needs no administrator rights.
+3. Open **Mori** from the Start menu.
+
+| You need | |
+|---|---|
+| Windows | 11, 64-bit Intel or AMD. Windows 10 and Arm are untested |
+| Memory | 16 GB or more. 8 GB is unproven |
+| Graphics card | Not needed |
+| Disk | 8 GB free. The smaller model is about 3.4 GB, the larger 5.2 GB |
+
+Windows does not have everything yet: see [what is missing](GUIDE.md#what-windows-does-not-have-yet).
+
 ## Screenshots
 
 | Meet Mori | What Mori may do | Guided tour |
@@ -42,6 +61,8 @@ This is an early build for developers. Expect bugs.
 | <img src="assets/screenshots/04-chat.png" width="260" alt="Chat screen"> | <img src="assets/screenshots/05-see-and-hear.png" width="260" alt="See and hear screen"> | <img src="assets/screenshots/06-settings.png" width="260" alt="Settings screen"> |
 
 ## What you get
+
+This table is about macOS. On Windows, see [what is missing](GUIDE.md#what-windows-does-not-have-yet).
 
 | Feature | What it does | How it turns on |
 |---|---|---|
@@ -69,7 +90,7 @@ Setup, talking to Mori, privacy, troubleshooting and removal: **[GUIDE.md](GUIDE
 - Mori can be wrong, and can say she did something she did not.
 - Do not rely on Mori in an emergency. She can miss signs that someone needs help.
 - While **Act** is allowed, content in a web page or app could mislead Mori. Keep private things off screen while she works.
-- This build does not update itself. Install a newer `.dmg` over it.
+- This build does not update itself. Install a newer `.dmg` over it, or on Windows run **Install Mori** from the newer zip.
 
 ## Report a problem
 
