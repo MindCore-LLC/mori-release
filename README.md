@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.0.0%20alpha%202-e59db1" alt="Version 1.0.0 alpha 2">
+  <img src="https://img.shields.io/badge/version-1.0.0%20alpha%203-e59db1" alt="Version 1.0.0 alpha 3">
   <img src="https://img.shields.io/badge/macOS-26.2%2B-black?logo=apple" alt="macOS 26.2 or later">
   <img src="https://img.shields.io/badge/chip-Apple%20silicon-black" alt="Apple silicon">
   <img src="https://img.shields.io/badge/notarized-not%20yet-orange" alt="Not notarized yet">
@@ -16,7 +16,7 @@ Mori is a desktop companion that lives on your Mac. You talk to her or type, her
 
 ## Download
 
-### [Get Mori 1.0.0 alpha 2 (.dmg)](../../releases/tag/v1.0.0-alpha.2)
+### [Get Mori 1.0.0 alpha 3 (.dmg)](../../releases/tag/v1.0.0-alpha.3)
 
 > [!IMPORTANT]
 > **macOS will block Mori the first time you open it.** Mori is not notarized by Apple yet. The app is not damaged.
@@ -62,14 +62,14 @@ This is an early build for developers. Expect bugs.
 
 ## Guide
 
-Setup, talking to Mori, privacy, troubleshooting and removal: **[GUIDE.md](GUIDE.md)**
+Setup, talking to Mori, privacy, troubleshooting and removal: **[GUIDE.md](GUIDE.md)**. Changes in each version: **[CHANGELOG.md](CHANGELOG.md)**.
 
 ## Before you rely on it
 
 - Mori can be wrong, and can say she did something she did not.
 - Do not rely on Mori in an emergency. She can miss signs that someone needs help.
 - While **Act** is allowed, content in a web page or app could mislead Mori. Keep private things off screen while she works.
-- Mori checks for new versions and shows an **Update** button. If the first alpha shows none, install the newer `.dmg` over it.
+- Mori checks for new versions and shows an **Update** button. If no Update button appears, install the newer `.dmg` over it.
 
 ## Report a problem
 

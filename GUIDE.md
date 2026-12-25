@@ -1,10 +1,10 @@
-# Mori 1.0.0 alpha 2 guide
+# Mori 1.0.0 alpha 3 guide
 
 [Back to the download page](README.md)
 
 ## Install
 
-1. Download `Mori-1.0.0-alpha-arm64.dmg` and `SHA256SUMS` from the [release](../../releases/tag/v1.0.0-alpha.2).
+1. Download `Mori-1.0.0-alpha-arm64.dmg` and `SHA256SUMS` from the [release](../../releases/tag/v1.0.0-alpha.3).
 2. Optional check, in the folder with both files: `shasum -a 256 -c SHA256SUMS`
 3. Open the `.dmg`, drag **Mori** into **Applications**, then eject the disk image.
 4. Open Mori. Click **Done** on the warning.
@@ -29,6 +29,7 @@
 
 - Memory is off until you turn it on in the tour, with **Allow all**, or in **Settings > Memory consent**.
 - When it is on, Mori saves facts you tell her without asking, including private ones such as health. She does not save passwords, keys, card or ID numbers.
+- While Memory is on, Mori can look back at your earlier chats. **Settings > Activity** shows when she did, and **Settings > Export data** includes your kept chats.
 - Delete entries in **Memory**. **Settings > Export data** saves a copy. **Settings > Delete all data** erases memory and your choices.
 - **Help train Affective's own models** in Settings is separate and off unless you turn it on.
 - Your data is in `~/Library/Application Support/com.moricrew.mori`.
@@ -48,6 +49,7 @@ If a permission does not take effect, quit Mori and open it again. If a "Keychai
 ## Known limits
 
 - Voice replies take about a second or more, and can stutter on a busy Mac.
+- Mori can miss indirect signs that someone needs help. Do not rely on her in an emergency.
 - With **Act** allowed, Mori types into documents without asking. Text on screen could steer what she types.
 - Mori stops reading a window when it moves to another desktop Space.
 - The first web search after launch can fail. Press **Try again**.
