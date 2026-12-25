@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.0.0%20alpha-e59db1" alt="Version 1.0.0 alpha">
-  <img src="https://img.shields.io/badge/macOS-27.2%2B-black?logo=apple" alt="macOS 27.2 or later">
+  <img src="https://img.shields.io/badge/version-1.0.0%20alpha%202-e59db1" alt="Version 1.0.0 alpha 2">
+  <img src="https://img.shields.io/badge/macOS-26.2%2B-black?logo=apple" alt="macOS 26.2 or later">
   <img src="https://img.shields.io/badge/chip-Apple%20silicon-black" alt="Apple silicon">
   <img src="https://img.shields.io/badge/notarized-not%20yet-orange" alt="Not notarized yet">
   <img src="https://img.shields.io/badge/runs-on%20your%20Mac-2ea44f" alt="Runs on your Mac">
@@ -16,7 +16,7 @@ Mori is a desktop companion that lives on your Mac. You talk to her or type, her
 
 ## Download
 
-### [Get Mori 1.0.0 alpha (.dmg)](../../releases/tag/v1.0.0-alpha)
+### [Get Mori 1.0.0 alpha 2 (.dmg)](../../releases/tag/v1.0.0-alpha.2)
 
 > [!IMPORTANT]
 > **macOS will block Mori the first time you open it.** Mori is not notarized by Apple yet. The app is not damaged.
@@ -27,7 +27,7 @@ Mori is a desktop companion that lives on your Mac. You talk to her or type, her
 | You need | |
 |---|---|
 | Mac | Apple silicon (M1 or newer). Intel does not run it |
-| macOS | 27.2 or later |
+| macOS | 26.2 or later. Tested on 27.2 only; macOS 26 is untested |
 | Memory | 16 GB or more. 8 GB is unproven |
 | Disk | 12 GB free. The models are about 7 GB |
 
@@ -50,7 +50,7 @@ This is an early build for developers. Expect bugs.
 | Desktop character | Mori on your screen. Drag her or hide her from the menu bar | Always available |
 | Memory | She remembers facts about you. View and delete them | Off until you turn it on |
 | See your screen | Reads the window you are on when you chat | You allow it with Touch ID |
-| Act on your Mac | Clicks and types in your apps. Risky steps ask again | You allow it with Touch ID |
+| Act on your Mac | Clicks and types in your apps. Paying, sending, deleting and unknown buttons ask again | You allow it with Touch ID |
 | Hear | Listens to your Mac's audio | You start it in See & hear |
 | Reminders, drawings, web search | Ask in chat. Web search needs Chrome, Edge or Brave | Ask; web search asks before it runs |
 | Goals and journal | Set goals and routines, and read the journal Mori writes. Set quiet hours | **Settings > Routines** |
@@ -69,7 +69,7 @@ Setup, talking to Mori, privacy, troubleshooting and removal: **[GUIDE.md](GUIDE
 - Mori can be wrong, and can say she did something she did not.
 - Do not rely on Mori in an emergency. She can miss signs that someone needs help.
 - While **Act** is allowed, content in a web page or app could mislead Mori. Keep private things off screen while she works.
-- This build does not update itself. Install a newer `.dmg` over it.
+- Mori checks for new versions and shows an **Update** button. If the first alpha shows none, install the newer `.dmg` over it.
 
 ## Report a problem
 
