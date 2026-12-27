@@ -88,7 +88,7 @@ When there is a new version, an **Update** button appears in Mori. Press it, and
 | Seeing your screen | You choose one window in **See & hear**. She does not follow the window you are on |
 | Acting in your apps | Not in terminals, File Explorer, Settings or most apps from the Microsoft Store |
 | Web search | Needs Chrome or Edge |
-| Your voice | Mori can learn your voice in Settings, so she answers you and not others. Off until you set it up |
+| Your voice | Mori can learn your voice, during setup or in **Settings > Your voice**. In hands-free she then listens to you and not to other people |
 
 Mori's own voice on Windows is made with [Pocket TTS](https://huggingface.co/kyutai/pocket-tts) by Kyutai, used under CC BY 4.0 and converted to GGUF by EryriLabs.
 
