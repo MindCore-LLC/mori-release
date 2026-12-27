@@ -3,11 +3,12 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.0.0%20alpha-e59db1" alt="Version 1.0.0 alpha">
-  <img src="https://img.shields.io/badge/macOS-27.2%2B-black?logo=apple" alt="macOS 27.2 or later">
+  <img src="https://img.shields.io/badge/version-1.0.0%20alpha%203-e59db1" alt="Version 1.0.0 alpha 3">
+  <img src="https://img.shields.io/badge/macOS-26.2%2B-black?logo=apple" alt="macOS 26.2 or later">
   <img src="https://img.shields.io/badge/chip-Apple%20silicon-black" alt="Apple silicon">
+  <img src="https://img.shields.io/badge/Windows-11%20x64-0078D4" alt="Windows 11, 64-bit">
   <img src="https://img.shields.io/badge/notarized-not%20yet-orange" alt="Not notarized yet">
-  <img src="https://img.shields.io/badge/runs-on%20your%20Mac-2ea44f" alt="Runs on your Mac">
+  <img src="https://img.shields.io/badge/runs-on%20your%20computer-2ea44f" alt="Runs on your computer">
 </p>
 
 # Mori
@@ -16,7 +17,7 @@ Mori is a desktop companion that lives on your Mac or Windows PC. You talk to he
 
 ## Download
 
-### [Get Mori 1.0.0 alpha (.dmg)](../../releases/tag/v1.0.0-alpha)
+### [Get Mori 1.0.0 alpha 3 (.dmg)](../../releases/tag/v1.0.0-alpha.3)
 
 > [!IMPORTANT]
 > **macOS will block Mori the first time you open it.** Mori is not notarized by Apple yet. The app is not damaged.
@@ -27,30 +28,29 @@ Mori is a desktop companion that lives on your Mac or Windows PC. You talk to he
 | You need | |
 |---|---|
 | Mac | Apple silicon (M1 or newer). Intel does not run it |
-| macOS | 27.2 or later |
+| macOS | 26.2 or later. Tested on 27.2 only; macOS 26 is untested |
 | Memory | 16 GB or more. 8 GB is unproven |
 | Disk | 12 GB free. The models are about 7 GB |
 
 This is an early build for developers. Expect bugs.
 
-### [Get Mori 1.0.0 alpha for Windows (.zip)](../../releases/tag/v1.0.0-alpha)
+### [Get Mori 1.0.0 alpha 3 for Windows (.exe)](../../releases/tag/v1.0.0-alpha.3)
 
 > [!IMPORTANT]
 > **Windows will warn you the first time.** Mori is not code-signed yet. On "Windows protected your PC", click **More info**, then **Run anyway**.
 > If **Smart App Control** is on, Windows blocks Mori and gives no such button. Mori cannot run on that PC until it is signed.
 
-1. Download `Mori-1.0.0-alpha-windows-x64.zip`, right-click it and choose **Extract All**.
-2. Open **Install Mori** in the extracted folder. It needs no administrator rights.
-3. Open **Mori** from the Start menu.
+1. Download `Mori-1.0.0-alpha-windows-x64-setup.exe` and open it. It needs no administrator rights.
+2. Open **Mori** from the Start menu.
 
 | You need | |
 |---|---|
 | Windows | 11, 64-bit Intel or AMD. Windows 10 and Arm are untested |
 | Memory | 16 GB or more. 8 GB is unproven |
 | Graphics card | Not needed |
-| Disk | 8 GB free. The smaller model is about 3.4 GB, the larger 5.2 GB |
+| Disk | 8 GB free. The smaller model is about 3.4 GB, the larger 5.2 GB. Speech adds up to 0.4 GB |
 
-Windows does not have everything yet: see [what is missing](GUIDE.md#what-windows-does-not-have-yet).
+Some things work differently on Windows: see [the list](GUIDE.md#what-is-different-on-windows).
 
 ## Screenshots
 
@@ -62,7 +62,7 @@ Windows does not have everything yet: see [what is missing](GUIDE.md#what-window
 
 ## What you get
 
-This table is about macOS. On Windows, see [what is missing](GUIDE.md#what-windows-does-not-have-yet).
+This table is about macOS. For Windows, see [what is different](GUIDE.md#what-is-different-on-windows).
 
 | Feature | What it does | How it turns on |
 |---|---|---|
@@ -71,7 +71,7 @@ This table is about macOS. On Windows, see [what is missing](GUIDE.md#what-windo
 | Desktop character | Mori on your screen. Drag her or hide her from the menu bar | Always available |
 | Memory | She remembers facts about you. View and delete them | Off until you turn it on |
 | See your screen | Reads the window you are on when you chat | You allow it with Touch ID |
-| Act on your Mac | Clicks and types in your apps. Risky steps ask again | You allow it with Touch ID |
+| Act on your Mac | Clicks and types in your apps. Paying, sending, deleting and unknown buttons ask again | You allow it with Touch ID |
 | Hear | Listens to your Mac's audio | You start it in See & hear |
 | Reminders, drawings, web search | Ask in chat. Web search needs Chrome, Edge or Brave | Ask; web search asks before it runs |
 | Goals and journal | Set goals and routines, and read the journal Mori writes. Set quiet hours | **Settings > Routines** |
@@ -83,14 +83,14 @@ This table is about macOS. On Windows, see [what is missing](GUIDE.md#what-windo
 
 ## Guide
 
-Setup, talking to Mori, privacy, troubleshooting and removal: **[GUIDE.md](GUIDE.md)**
+Setup, talking to Mori, privacy, troubleshooting and removal: **[GUIDE.md](GUIDE.md)**. Changes in each version: **[CHANGELOG.md](CHANGELOG.md)**.
 
 ## Before you rely on it
 
 - Mori can be wrong, and can say she did something she did not.
 - Do not rely on Mori in an emergency. She can miss signs that someone needs help.
 - While **Act** is allowed, content in a web page or app could mislead Mori. Keep private things off screen while she works.
-- This build does not update itself. Install a newer `.dmg` over it, or on Windows run **Install Mori** from the newer zip.
+- Mori checks for new versions and shows an **Update** button. If no Update button appears, install the newer `.dmg` over it, or on Windows run the newer installer.
 
 ## Report a problem
 

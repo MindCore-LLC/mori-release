@@ -1,0 +1,129 @@
+# Changelog
+
+What changed in each version of Mori for macOS. Newest first.
+
+## 1.0.0 alpha 3
+- With Memory on, Mori can now look back at your earlier chats, so "What did we talk about yesterday?" can be answered. Activity shows when she did, and Export includes your kept chats.
+- With Memory on, Mori's hello may ask how an exam, trip or interview you mentioned is going.
+- Clicking Mori opens Chat without starting the microphone.
+- Downloads now show how much is left and a rough time remaining.
+- Links with brackets or a quoted title open correctly, and Copy can be reached with the keyboard.
+- When Mori uses the cloud model, a private reply she gave earlier is no longer sent to DeepSeek.
+- A reopened long chat now keeps to the same size limit as one you left open.
+- Mori now mends a blended word at the end of a longer word too, such as "I don'm known".
+- Chat got handier: copy any reply or code block with one press, open web links in your browser, and see a line that shows which day messages are from.
+- You can now search your chat: press Search chat, type a word, and jump between the matching messages with Enter or the arrow keys.
+- Press the Up arrow in an empty message box to bring back your last message, change it and send it again.
+- You can now pick Small, Normal or Large text in Settings, and see a list of Mori's keyboard shortcuts there.
+- You can now search your memories on the Memory page by typing a word.
+- What's new now lists only the current version's changes.
+- The "Lens stopped" chip now goes away when you open the See & hear page, and the tour stays on the step you see if the next one cannot load.
+- Mori now says "I don't know" and "I'm" correctly in more replies, including ones with curly apostrophes.
+- Mori now works out more date questions herself, like "when is next Friday?" or "how many days until March 3?", and tells the time in more big cities such as San Francisco, Mumbai and Beijing.
+- Settings now shows how much disk space Mori uses for her models, her voices, and her memory, chats and logs.
+- Say "say that again" or "what did you say?" and Mori repeats her last reply word for word. She will not repeat a memory you deleted or corrected.
+- Mori's reply now shows in full when her window is hidden or behind other windows, instead of staying on the typing dots.
+- The text under each switch on the permissions page now matches the switch right away, and says when a change is not saved yet.
+- When Lens stops on its own, a "Lens stopped" chip now shows on every page, and Why tells you the reason.
+- The setup tour no longer shows an empty card if a picture or sound fails to load.
+- Mori no longer says "I don'm" in replies that use search, watching or apps.
+- Mori now asks before typing text you did not write in any web browser, not only the well-known ones.
+- Mori now acts on a short "yes" or "do it" to her own offer and no longer asks what you mean.
+- If the search window does not open on the first try, Mori now tries once more by itself.
+- Mori no longer says she heard nothing when the computer goes quiet right after something was said.
+- Mori's log file now says more about what the model did (kind, sizes, timings, error codes) and never includes what was said or seen.
+- Mori no longer tells you to press a card or button that is not on screen.
+- Mori now speaks her reply when you type too. Turn it off in Settings under Mori's voice.
+
+## 1.0.0 alpha 2
+- When an app is on another desktop, Mori says so instead of "not open".
+- If Mori runs out of steps after changing something, she says so instead of "Not done".
+- The box showing where Mori is working now sits on the right spot.
+- Mori types into documents without asking first. In a web browser she still asks before typing words that are not yours.
+- A task in an app with several windows open now uses the one in front instead of giving up.
+- Asked to type something in an app, Mori now sends the app a step it accepts, and says plainly when it could not.
+- Tasks in an app no longer fail partway on a busy window, and a failed one now says why in plain words.
+- The screen permission now says that Mori can read Discord, Slack, Teams and web pages.
+- Asked what it can do, Mori now lists all of it, including what needs a permission turned on.
+- Asked for an email or message, Mori writes the draft instead of asking questions first.
+- Mori no longer claims to like or have done what you mention.
+- Asked for a reminder, Mori now points at the Make this a goal button instead of saying she can't.
+- After you stop a reply before it starts, "where were we?" now brings your question back.
+- Asked how to delete your data, Mori now points at the right button.
+- A long first message with a question about itself is now answered.
+- "Ping me", "nudge me" and "don't let me forget" now offer the Make this a goal button.
+- Mori says more than "Got it" when you tell her something.
+- Mori now answers in Japanese, Korean, Hindi, Dutch, Italian, Polish and Turkish instead of slipping into English or Chinese.
+- A plain goodbye such as "Bye." no longer brings up the help card.
+- Asked what you said first, or about a chat from before a restart, Mori no longer makes it up.
+- Mori now stays in Spanish, French, German or Portuguese for more everyday phrases.
+- More ways of asking for something in an app now work, and Mori no longer promises a reminder she has not set.
+- Asking for the time, tomorrow's date or whether she has a memory now gets a direct, correct answer.
+- A reminder now arrives when it is due, not up to a minute later.
+- Mori now remembers what you told her much longer in one chat, such as your name or your pet's.
+- Mori asks fewer questions back and no longer repeats her introduction when you just say her name.
+- Asked about logs, memory or deleting your data, Mori now says the app keeps them and where to find them in Settings.
+- Mori now tells you the time and date when you ask, typed or by voice.
+- Mori now answers in Chinese, Spanish, French, German or Portuguese when you write in one.
+- Asking her to make a picture of something now gets a clear answer that she draws diagrams.
+- Drawing a diagram no longer shows up as an extra reply in Activity.
+- Ratings and Regenerate now stay with the right reply, also after a restart.
+- Sending a new message no longer leaves her current message cut off mid-sentence.
+- Her spoken answer now appears right under what you said.
+- Pressing Regenerate while Mori is paused now tells you to resume first.
+- Tables in replies now look like tables.
+- Hebrew and Arabic messages now read the right way, with punctuation in place.
+- You can now find a setting: press Find a setting in Settings, or Cmd+F or Ctrl+F anywhere, and type a word.
+- Asking about a drawing, or just mentioning one, no longer makes her draw a new one.
+- In casual chat Mori now answers in a few short messages with natural pauses, and nods when you tell her something that matters.
+- After you turn hands-free on, you can talk to Mori right away, without saying her name first.
+- Hands-free now says it is listening only once it can really hear you.
+- Calling Mori by name no longer makes her repeat her opening question.
+- When you ask Mori to draw without saying what, she now asks first instead of posting a random diagram.
+- Mori now remembers what you were asking for over the next messages, such as a drawing or something to type.
+- Mori now says plainly that she draws diagrams, not pictures, and no longer pretends a picture appeared.
+- Asking by chat or voice to do something in an app now puts a Start card in chat, or tells you to turn on Act.
+- Mori no longer greets you again in the middle of a conversation.
+- When you talk over Mori, she now remembers what you both said.
+- When Mori is too busy to check a message for signs you may be at risk, she now watches for them while she replies.
+- Mori now makes sure the model answering her is the one she started.
+- When reading the words in a shared window is slow, Mori now answers without them instead of making you wait.
+- If Mori loses the window you shared, it now tells you so.
+- Stopping window sharing while Mori is still preparing a reply now leaves that window out of the reply.
+- Mori no longer shows three hands while she walks, and no longer jumps between poses when she stops walking, sits, hangs or is set down.
+- Mori now moves more smoothly from one pose to the next, and no longer hops upward when you set her down.
+- Mori's right-click menu now looks like the rest of the app.
+- You can now throw Mori: flick and let go, and she flies, bounces and lands.
+- When the window you shared goes away, Mori no longer tells you to check Screen Recording if it is already on.
+- When you write mostly in Russian, Mori now answers in Russian.
+- Mori now runs on macOS 26.2 and later, not only on the newest macOS.
+- Mori now checks that the installer download and the update list are really from Mori's makers before using them.
+- Hands-free no longer turns off when you plug or unplug headphones twice in a minute.
+- Hear no longer stops when it hears no words.
+- When you name an app that is closed or off limits, Mori now says so instead of working in another window.
+- Mori now stops listening and watching when another person switches to their own account on this Mac.
+- Locking the screen now stops Mori's actions and screen reading even when voice is not running.
+- Mori now shows what's new after an update. You can open it again in Settings.
+- Opening Mori a second time now tells you it is already open.
+- One failed request no longer leaves Mori stuck on "busy".
+- Pasting a very long list of numbers no longer freezes Mori.
+- A message that is too long to send now stays in the box, and Mori says why.
+- Regenerate no longer erases the message you are writing.
+- If a reply rating or a journal delete does not work, Mori now says so.
+- A very long memory list no longer breaks Memory or Routines. Mori shows the newest ones and tells you when older ones are left out.
+- A model file that is missing or incomplete is offered for download again.
+- Setup is steadier: Start no longer gets stuck while a download is running, and after a restart Mori only suggests a model your Mac can run.
+- Delete all now also forgets your permission to download Mori's voice.
+- Mori recovers better from damaged files.
+- A memory you delete just before quitting no longer comes back.
+- Reminders now respect quiet hours and Pause, survive quitting, and keep their time when the clock or time zone changes.
+- Card numbers, one-time codes and door codes are now left out of memory and screen reading more reliably.
+- Locking your Mac now stops Mori from acting on it.
+- Mori now says when it can hear sounds but not words.
+- Mori checks for a new version every few hours, not only at launch.
+- Security updates.
+- From this version on, pressing Update downloads, installs and restarts Mori in one click.
+- The list of windows Mori can look at and the Task button are readable again, and the chat shows the whole character.
+
+## 1.0.0 alpha
+- The first alpha of Mori for macOS.

@@ -1,4 +1,4 @@
-# Mori 1.0.0 alpha guide
+# Mori 1.0.0 alpha 3 guide
 
 [Back to the download page](README.md)
 
@@ -6,7 +6,7 @@ This guide is written for macOS. Windows has [its own part](#mori-on-windows).
 
 ## Install
 
-1. Download `Mori-1.0.0-alpha-arm64.dmg` and `SHA256SUMS` from the [release](../../releases/tag/v1.0.0-alpha).
+1. Download `Mori-1.0.0-alpha-arm64.dmg` and `SHA256SUMS` from the [release](../../releases/tag/v1.0.0-alpha.3).
 2. Optional check, in the folder with both files: `shasum -a 256 -c SHA256SUMS`
 3. Open the `.dmg`, drag **Mori** into **Applications**, then eject the disk image.
 4. Open Mori. Click **Done** on the warning.
@@ -31,6 +31,7 @@ This guide is written for macOS. Windows has [its own part](#mori-on-windows).
 
 - Memory is off until you turn it on in the tour, with **Allow all**, or in **Settings > Memory consent**.
 - When it is on, Mori saves facts you tell her without asking, including private ones such as health. She does not save passwords, keys, card or ID numbers.
+- While Memory is on, Mori can look back at your earlier chats. **Settings > Activity** shows when she did, and **Settings > Export data** includes your kept chats.
 - Delete entries in **Memory**. **Settings > Export data** saves a copy. **Settings > Delete all data** erases memory and your choices.
 - **Help train Affective's own models** in Settings is separate and off unless you turn it on.
 - Your data is in `~/Library/Application Support/com.moricrew.mori`.
@@ -50,7 +51,8 @@ If a permission does not take effect, quit Mori and open it again. If a "Keychai
 ## Known limits
 
 - Voice replies take about a second or more, and can stutter on a busy Mac.
-- Messages written mostly in Russian can be answered in English.
+- Mori can miss indirect signs that someone needs help. Do not rely on her in an emergency.
+- With **Act** allowed, Mori types into documents without asking. Text on screen could steer what she types.
 - Mori stops reading a window when it moves to another desktop Space.
 - The first web search after launch can fail. Press **Try again**.
 
@@ -63,30 +65,32 @@ If a permission does not take effect, quit Mori and open it again. If a "Keychai
 
 ### Install
 
-1. Download `Mori-1.0.0-alpha-windows-x64.zip` and `SHA256SUMS-windows` from the [release](../../releases/tag/v1.0.0-alpha).
-2. Optional check, in PowerShell: `Get-FileHash Mori-1.0.0-alpha-windows-x64.zip`. The result must match the line in `SHA256SUMS-windows`.
-3. Right-click the zip, choose **Extract All**, and open **Install Mori** in the new folder.
-4. If Windows says it protected your PC, click **More info**, then **Run anyway**. It can ask again when you first open Mori.
-5. Open **Mori** from the Start menu. You can delete the zip and the folder.
+1. Download `Mori-1.0.0-alpha-windows-x64-setup.exe` and `SHA256SUMS-windows` from the [release](../../releases/tag/v1.0.0-alpha.3).
+2. Optional check, in PowerShell: `Get-FileHash Mori-1.0.0-alpha-windows-x64-setup.exe`. The result must match the line in `SHA256SUMS-windows`.
+3. Open the installer. If Windows says it protected your PC, click **More info**, then **Run anyway**.
+4. Open **Mori** from the Start menu.
 
-To update, do the same with the newer zip. Your models, memories and settings stay.
+When there is a new version, an **Update** button appears in Mori. Press it, and she installs it and opens again. **Settings > Check for updates** asks at once. If that does not work, run the newer installer. Your models, memories and settings stay.
 
 ### First run
 
-1. Confirm you are 18 or older and press **Start**. Mori downloads her model, then a 148 MB file that lets her understand speech.
+1. Confirm you are 18 or older and press **Start**. Mori downloads her model, then the files she needs to understand speech and to speak. You can type until they are there.
 2. Allow the microphone. If it stays off, turn on **Microphone access** and **Let desktop apps access your microphone** in **Settings > Privacy & security > Microphone**.
-3. Hold the mic button (or Space) to talk, or type.
+3. Say "Mori", hold the mic button (or Space) to talk, or type.
+4. To let Mori act in your apps, set up a PIN, your face or a fingerprint in Windows Hello first. Windows then asks for it before a risky step.
 
-### What Windows does not have yet
+### What is different on Windows
 
 | Feature | On Windows |
 |---|---|
-| Hands-free talking | Hold the mic button instead |
-| Mori's own voice | She uses a Windows voice |
-| Languages you can speak | English only. You can type in other languages |
-| Seeing your screen | Choose one window in **See & hear**. She does not follow the window you are on |
-| Acting in your apps, web search | Not available |
-| Updates | Install the newer zip yourself |
+| Mori's own voice | English only, on a PC with 16 GB of memory whose Windows is in English. Otherwise she uses a Windows voice |
+| Languages you can speak | English if your Windows is in English. Otherwise many languages |
+| Seeing your screen | You choose one window in **See & hear**. She does not follow the window you are on |
+| Acting in your apps | Not in terminals, File Explorer, Settings or most apps from the Microsoft Store |
+| Web search | Needs Chrome or Edge |
+| Your voice | Mori can learn your voice in Settings, so she answers you and not others. Off until you set it up |
+
+Mori's own voice on Windows is made with [Pocket TTS](https://huggingface.co/kyutai/pocket-tts) by Kyutai, used under CC BY 4.0 and converted to GGUF by EryriLabs.
 
 ### Your data
 
