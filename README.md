@@ -34,7 +34,7 @@ Mori is a desktop companion that lives on your Mac or Windows PC. You talk to he
 
 This is an early build for developers. Expect bugs.
 
-### [Get Mori 1.0.0 alpha 3 for Windows (.exe)](../../releases/tag/v1.0.0-alpha.3)
+### [Get Mori 1.0.0 alpha 3 for Windows (.exe)](../../releases/tag/v1.0.0-alpha.3-windows)
 
 > [!IMPORTANT]
 > **Windows will warn you the first time.** Mori is not code-signed yet. On "Windows protected your PC", click **More info**, then **Run anyway**.
@@ -46,7 +46,8 @@ This is an early build for developers. Expect bugs.
 | You need | |
 |---|---|
 | Windows | 11, 64-bit Intel or AMD. Windows 10 and Arm are untested |
-| Memory | 16 GB or more. 8 GB is unproven |
+| Memory | 16 GB recommended, 8 GB at least. She has not been tried on a real 8 GB PC |
+| Processor | Quickest with at least 4 cores and AVX2. She works on less, but slowly |
 | Graphics card | Not needed |
 | Disk | 8 GB free. The smaller model is about 3.4 GB, the larger 5.2 GB. The speech file adds 0.15 GB |
 
@@ -90,7 +91,7 @@ Setup, talking to Mori, privacy, troubleshooting and removal: **[GUIDE.md](GUIDE
 - Mori can be wrong, and can say she did something she did not.
 - Do not rely on Mori in an emergency. She can miss signs that someone needs help.
 - While **Act** is allowed, content in a web page or app could mislead Mori. Keep private things off screen while she works.
-- Mori checks for new versions and shows an **Update** button. If no Update button appears, install the newer `.dmg` over it. On Windows there is no Update button yet: download and run the newer installer.
+- Mori checks for new versions and shows an **Update** button. If no Update button appears, install the newer `.dmg` over it. On Windows, download and run the newer installer instead.
 
 ## Report a problem
 

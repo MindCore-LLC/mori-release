@@ -65,12 +65,12 @@ If a permission does not take effect, quit Mori and open it again. If a "Keychai
 
 ### Install
 
-1. Download `Mori-1.0.0-alpha-windows-x64-setup.exe` and `SHA256SUMS-windows` from the [release](../../releases/tag/v1.0.0-alpha.3).
+1. Download `Mori-1.0.0-alpha-windows-x64-setup.exe` and `SHA256SUMS-windows` from the [release](../../releases/tag/v1.0.0-alpha.3-windows).
 2. Optional check, in PowerShell: `Get-FileHash Mori-1.0.0-alpha-windows-x64-setup.exe`. The result must match the line in `SHA256SUMS-windows`.
 3. Open the installer. If Windows says it protected your PC, click **More info**, then **Run anyway**.
 4. Open **Mori** from the Start menu.
 
-There is no Update button on Windows yet. To update, quit Mori, then download and run the newer installer. Your models, memories and settings stay.
+When a newer version is out, Mori shows an **Update** button. Press it, and she installs it and opens again. If the button does not appear, quit Mori, then download and run the newer installer. Your models, memories and settings stay either way.
 
 ### First run
 
