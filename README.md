@@ -17,7 +17,7 @@ Mori is a desktop companion that lives on your Mac or Windows PC. You talk to he
 
 ## Download
 
-### [Get Mori 1.0.0 alpha 3 (.dmg)](../../releases/tag/v1.0.0-alpha.3)
+### [Get Mori 1.0.0 alpha 2 for Mac (.dmg)](../../releases/tag/v1.0.0-alpha.2)
 
 > [!IMPORTANT]
 > **macOS will block Mori the first time you open it.** Mori is not notarized by Apple yet. The app is not damaged.
