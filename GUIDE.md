@@ -70,11 +70,11 @@ If a permission does not take effect, quit Mori and open it again. If a "Keychai
 3. Open the installer. If Windows says it protected your PC, click **More info**, then **Run anyway**.
 4. Open **Mori** from the Start menu.
 
-When there is a new version, an **Update** button appears in Mori. Press it, and she installs it and opens again. **Settings > Check for updates** asks at once. If that does not work, run the newer installer. Your models, memories and settings stay.
+There is no Update button on Windows yet. To update, quit Mori, then download and run the newer installer. Your models, memories and settings stay.
 
 ### First run
 
-1. Confirm you are 18 or older and press **Start**. Mori downloads her model, then the files she needs to understand speech and to speak. You can type until they are there.
+1. Confirm you are 18 or older and press **Start**. Mori downloads her model, then the file she needs to understand speech. You can type until it is there.
 2. Allow the microphone. If it stays off, turn on **Microphone access** and **Let desktop apps access your microphone** in **Settings > Privacy & security > Microphone**.
 3. Say "Mori", hold the mic button (or Space) to talk, or type.
 4. To let Mori act in your apps, set up a PIN, your face or a fingerprint in Windows Hello first. Windows then asks for it before a risky step.
@@ -83,14 +83,12 @@ When there is a new version, an **Update** button appears in Mori. Press it, and
 
 | Feature | On Windows |
 |---|---|
-| Mori's own voice | English only, on a PC with 16 GB of memory whose Windows is in English. Otherwise she uses a Windows voice |
+| Mori's own voice | Not yet. She speaks with a Windows voice |
 | Languages you can speak | English if your Windows is in English. Otherwise many languages |
 | Seeing your screen | You choose one window in **See & hear**. She does not follow the window you are on |
 | Acting in your apps | Not in terminals, File Explorer, Settings or most apps from the Microsoft Store |
 | Web search | Needs Chrome or Edge |
-| Your voice | Mori can learn your voice, during setup or in **Settings > Your voice**. In hands-free she then listens to you and not to other people |
-
-Mori's own voice on Windows is made with [Pocket TTS](https://huggingface.co/kyutai/pocket-tts) by Kyutai, used under CC BY 4.0 and converted to GGUF by EryriLabs.
+| Several people talking | Mori cannot tell voices apart, so in hands-free she may answer someone else or a TV. Around other people, hold to talk |
 
 ### Your data
 

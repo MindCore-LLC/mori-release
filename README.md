@@ -48,7 +48,7 @@ This is an early build for developers. Expect bugs.
 | Windows | 11, 64-bit Intel or AMD. Windows 10 and Arm are untested |
 | Memory | 16 GB or more. 8 GB is unproven |
 | Graphics card | Not needed |
-| Disk | 8 GB free. The smaller model is about 3.4 GB, the larger 5.2 GB. Speech adds up to 0.4 GB |
+| Disk | 8 GB free. The smaller model is about 3.4 GB, the larger 5.2 GB. The speech file adds 0.15 GB |
 
 Some things work differently on Windows: see [the list](GUIDE.md#what-is-different-on-windows).
 
@@ -90,7 +90,7 @@ Setup, talking to Mori, privacy, troubleshooting and removal: **[GUIDE.md](GUIDE
 - Mori can be wrong, and can say she did something she did not.
 - Do not rely on Mori in an emergency. She can miss signs that someone needs help.
 - While **Act** is allowed, content in a web page or app could mislead Mori. Keep private things off screen while she works.
-- Mori checks for new versions and shows an **Update** button. If no Update button appears, install the newer `.dmg` over it, or on Windows run the newer installer.
+- Mori checks for new versions and shows an **Update** button. If no Update button appears, install the newer `.dmg` over it. On Windows there is no Update button yet: download and run the newer installer.
 
 ## Report a problem
 
