@@ -17,7 +17,7 @@ Mori is a desktop companion that lives on your Mac or Windows PC. You talk to he
 
 ## Download
 
-### [Get Mori 1.0.0 alpha 2 for Mac (.dmg)](../../releases/tag/v1.0.0-alpha.2)
+### [Get Mori 1.0.0 alpha 3 for Mac (.dmg)](../../releases/tag/v1.0.0-alpha.3)
 
 > [!IMPORTANT]
 > **macOS will block Mori the first time you open it.** Mori is not notarized by Apple yet. The app is not damaged.
@@ -80,7 +80,7 @@ This table is about macOS. For Windows, see [what is different](GUIDE.md#what-is
 | Your data | Export a copy or delete everything | **Settings** |
 | Cloud model (optional) | "Think harder" sends that message to DeepSeek with your own key | Off unless you add a key |
 
-**Not in this alpha:** watching Reels, sending social messages, a mobile app.
+**Not in this alpha:** sending social messages, a mobile app.
 
 ## Guide
 
