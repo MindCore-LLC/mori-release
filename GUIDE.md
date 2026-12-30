@@ -1,4 +1,4 @@
-# Mori 1.0.0 alpha 3 guide
+# Mori 1.0.0 alpha 4 guide
 
 [Back to the download page](README.md)
 
@@ -6,7 +6,7 @@ This guide is written for macOS. Windows has [its own part](#mori-on-windows).
 
 ## Install
 
-1. Download `Mori-1.0.0-alpha-arm64.dmg` and `SHA256SUMS` from the [release](../../releases/tag/v1.0.0-alpha.3).
+1. Download `Mori-1.0.0-alpha-arm64.dmg` and `SHA256SUMS` from the [release](../../releases/tag/v1.0.0-alpha.4).
 2. Optional check, in the folder with both files: `shasum -a 256 -c SHA256SUMS`
 3. Open the `.dmg`, drag **Mori** into **Applications**, then eject the disk image.
 4. Open Mori. Click **Done** on the warning.

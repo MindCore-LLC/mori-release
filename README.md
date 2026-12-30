@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.0.0%20alpha%203-e59db1" alt="Version 1.0.0 alpha 3">
+  <img src="https://img.shields.io/badge/version-1.0.0%20alpha%204-e59db1" alt="Version 1.0.0 alpha 4">
   <img src="https://img.shields.io/badge/macOS-26.2%2B-black?logo=apple" alt="macOS 26.2 or later">
   <img src="https://img.shields.io/badge/chip-Apple%20silicon-black" alt="Apple silicon">
   <img src="https://img.shields.io/badge/Windows-11%20x64-0078D4" alt="Windows 11, 64-bit">
@@ -17,7 +17,7 @@ Mori is a desktop companion that lives on your Mac or Windows PC. You talk to he
 
 ## Download
 
-### [Get Mori 1.0.0 alpha 3 for Mac (.dmg)](../../releases/tag/v1.0.0-alpha.3)
+### [Get Mori 1.0.0 alpha 4 for Mac (.dmg)](../../releases/tag/v1.0.0-alpha.4)
 
 > [!IMPORTANT]
 > **macOS will block Mori the first time you open it.** Mori is not notarized by Apple yet. The app is not damaged.
