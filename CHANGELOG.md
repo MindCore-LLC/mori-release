@@ -3,6 +3,14 @@
 What changed in each version of Mori for macOS. Newest first.
 
 ## 1.0.0 alpha 4
+### New features
+- Mori now keeps knowledge objects for the people, projects, goals and events in her memories, with list, add, edit, confirm, remove, merge and undo through the runtime.
+- Correcting or deleting a memory also drops the knowledge objects that rested on it, with memory on or off.
+- Data export now includes those knowledge objects.
+
+<details>
+<summary>Bug fixes (10)</summary>
+
 - If a reply after an emergency leaves out the number to call, Mori adds the 911 line again.
 - Mori Deep is offered only on Macs with 32 GB of memory or more.
 - When Act rejects a step's settings, Mori can fix the step and try again instead of ending the task at once.
@@ -13,6 +21,7 @@ What changed in each version of Mori for macOS. Newest first.
 - Mori no longer stands over the Send button and the controls at the bottom of her chat window.
 - Mori's pictures load faster when the app starts.
 - "Goodbye forever, old laptop" no longer gets the crisis help card.
+</details>
 
 ## 1.0.0 alpha 3
 - Mori asks for permission once, not at every step. Press "Allow from now on", confirm with Touch ID, and she works in your apps and browser from then on, also after a restart. She still asks before she pays, sends, posts or deletes anything, and for passwords, account access and installing. Turn it off under Settings, Review all permissions.
